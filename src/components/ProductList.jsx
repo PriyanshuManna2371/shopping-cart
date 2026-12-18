@@ -1,4 +1,4 @@
-import { useCart } from "../context/CartContext";
+import { useCart } from "../context/cartContextStore";
 
 function ProductList() {
   const { products, dispatch } = useCart();

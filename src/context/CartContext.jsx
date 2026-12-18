@@ -1,6 +1,5 @@
-import { createContext, useContext, useReducer, useState } from "react";
-
-const CartContext = createContext();
+import { useReducer, useState } from "react";
+import { CartContext } from "./cartContextStore";
 
 const products = [
   { id: 1, name: "Laptop", price: 50000 },
@@ -89,8 +88,4 @@ export function CartProvider({ children }) {
       {children}
     </CartContext.Provider>
   );
-}
-
-export function useCart() {
-  return useContext(CartContext);
 }
